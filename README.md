@@ -1,5 +1,7 @@
 # The Desk MCP Server
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/corboo-desk-mcp-server-9k4xx8?v=9da22859734f2025b10a982d13ec5d64)](https://m8ven.ai/mcp/corboo-desk-mcp-server-9k4xx8?s=readme)
+
 An MCP (Model Context Protocol) server that gives AI assistants access to **The Desk** — daily AI and media intelligence by [Excelsior AI Collective](https://excelsioraicollective.com).
 
 No local files needed. Fetches directly from the live site.
