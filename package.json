@@ -1,24 +1,36 @@
 {
   "name": "@excelsior/desk-mcp-server",
-  "version": "1.0.0",
-  "description": "MCP server for The Desk by Excelsior AI Collective — daily AI and media intelligence. Gives any AI assistant access to curated AI/media news.",
+  "version": "1.1.0",
+  "description": "MCP server for The Desk by Excelsior AI Collective: daily AI and media intelligence. Gives any AI assistant access to curated AI and media news.",
   "main": "src/index.js",
   "type": "module",
   "bin": {
-    "desk-mcp": "./src/index.js"
+    "desk-mcp-server": "src/index.js",
+    "desk-mcp-server-http": "src/http.js"
   },
+  "files": [
+    "src",
+    "README.md"
+  ],
   "scripts": {
-    "start": "node src/index.js"
+    "start": "node src/index.js",
+    "start:http": "node src/http.js",
+    "check": "node --check src/server.js && node --check src/index.js && node --check src/http.js",
+    "test": "npm run check && node test/smoke.js"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "latest"
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
   },
   "keywords": ["mcp", "ai-news", "media", "excelsior", "the-desk", "ai", "news", "daily-digest"],
   "author": "Excelsior AI Collective",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/corboo/desk-mcp-server"
+    "url": "git+https://github.com/corboo/desk-mcp-server.git"
   },
   "homepage": "https://desk.excelsioraicollective.com"
 }
