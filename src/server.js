@@ -35,7 +35,9 @@ async function fetchArticles() {
   }
 
   try {
-    const response = await fetch(RSS_URL);
+    const response = await fetch(RSS_URL, {
+      headers: { "User-Agent": "TheDeskMCP/1.1" },
+    });
     if (!response.ok) throw new Error("HTTP " + response.status);
     const xml = await response.text();
 
@@ -60,6 +62,9 @@ async function fetchArticles() {
       });
     }
 
+    // Sort newest-first by pubDate
+    articles.sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate));
+
     articleCache = articles;
     lastFetch = now;
     return articles;
@@ -72,7 +77,9 @@ async function fetchArticles() {
 // Fetch the article page directly for full content
 async function fetchArticlePage(url) {
   try {
-    const response = await fetch(url);
+    const response = await fetch(url, {
+      headers: { "User-Agent": "TheDeskMCP/1.1" },
+    });
     if (!response.ok) return null;
     const html = await response.text();
 
@@ -93,7 +100,7 @@ function text(value) {
 export function createDeskServer() {
   const server = new McpServer({
     name: "the-desk-by-excelsior-ai-collective",
-    version: "1.1.0",
+    version: "1.1.1",
   });
 
   // Tool: today's edition

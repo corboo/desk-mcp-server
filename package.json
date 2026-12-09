@@ -1,6 +1,6 @@
 {
   "name": "@excelsior/desk-mcp-server",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "MCP server for The Desk by Excelsior AI Collective: daily AI and media intelligence. Gives any AI assistant access to curated AI and media news.",
   "main": "src/index.js",
   "type": "module",
@@ -25,7 +25,16 @@
     "@modelcontextprotocol/sdk": "^1.32.2",
     "zod": "^4.6.7"
   },
-  "keywords": ["mcp", "ai-news", "media", "excelsior", "the-desk", "ai", "news", "daily-digest"],
+  "keywords": [
+    "mcp",
+    "ai-news",
+    "media",
+    "excelsior",
+    "the-desk",
+    "ai",
+    "news",
+    "daily-digest"
+  ],
   "author": "Excelsior AI Collective",
   "license": "MIT",
   "repository": {
