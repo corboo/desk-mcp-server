@@ -1,4 +1,4 @@
-# The Desk MCP Server
+# The Desk by Excelsior AI Collective — MCP Server
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/corboo/desk-mcp-server)](https://m8ven.ai/mcp/corboo/desk-mcp-server?s=readme)
 

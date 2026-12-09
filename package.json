@@ -1,7 +1,7 @@
 {
   "name": "@excelsior/desk-mcp-server",
   "version": "1.0.0",
-  "description": "MCP server for The Desk — daily AI and media intelligence by Excelsior AI Collective. Gives any AI assistant access to curated AI/media news.",
+  "description": "MCP server for The Desk by Excelsior AI Collective — daily AI and media intelligence. Gives any AI assistant access to curated AI/media news.",
   "main": "src/index.js",
   "type": "module",
   "bin": {

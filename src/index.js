@@ -81,7 +81,7 @@ async function fetchArticlePage(url) {
 }
 
 const server = new McpServer({
-  name: "the-desk",
+  name: "the-desk-by-excelsior-ai-collective",
   version: "1.0.0",
 });
 
